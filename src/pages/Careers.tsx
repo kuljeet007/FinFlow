@@ -1,4 +1,3 @@
-import React from 'react'
 import { motion } from 'framer-motion'
 import { Users, MapPin, Clock, Briefcase, Heart, Lightbulb } from 'lucide-react'
 

@@ -1,4 +1,4 @@
-import React, { useRef } from 'react'
+import { useRef } from 'react'
 import { motion, useScroll, useTransform } from 'framer-motion'
 import { Shield, Smartphone, Fingerprint, Headphones, PhoneOff } from 'lucide-react'
 
@@ -10,7 +10,7 @@ const Security = () => {
   })
 
   const y = useTransform(scrollYProgress, [0, 1], ["0%", "40%"])
-  const opacity = useTransform(scrollYProgress, [0, 0.5, 1], [0, 1, 0])
+  // const opacity = useTransform(scrollYProgress, [0, 0.5, 1], [0, 1, 0])
   const securityFeatures = [
     {
       icon: Smartphone,

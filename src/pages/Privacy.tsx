@@ -1,4 +1,3 @@
-import React from 'react'
 import { motion } from 'framer-motion'
 import { Shield, Eye, Lock, Database, UserCheck } from 'lucide-react'
 

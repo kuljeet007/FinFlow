@@ -1,4 +1,4 @@
-import React, { useRef } from 'react'
+import { useRef } from 'react'
 import { motion, useScroll, useTransform } from 'framer-motion'
 import { Download, Smartphone, CreditCard, Shield, CheckCircle } from 'lucide-react'
 import { Link } from 'react-router-dom'
@@ -11,7 +11,7 @@ const AdditionalSections = () => {
   })
 
   const y = useTransform(scrollYProgress, [0, 1], ["0%", "60%"])
-  const opacity = useTransform(scrollYProgress, [0, 0.5, 1], [0, 1, 0])
+  // const opacity = useTransform(scrollYProgress, [0, 0.5, 1], [0, 1, 0])
   const benefits = [
     {
       icon: Download,

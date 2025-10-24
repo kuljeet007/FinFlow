@@ -1,4 +1,3 @@
-import React from 'react'
 import { motion } from 'framer-motion'
 import { CreditCard, Mail, Phone, MapPin, ExternalLink, Shield, Facebook, Twitter, Linkedin, Instagram, Youtube } from 'lucide-react'
 import { Link } from 'react-router-dom'

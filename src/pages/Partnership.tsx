@@ -1,6 +1,5 @@
-import React from 'react'
 import { motion } from 'framer-motion'
-import { Handshake, Building2, Users, Zap, CheckCircle, ArrowRight } from 'lucide-react'
+import { Building2, Users, Zap, CheckCircle, ArrowRight } from 'lucide-react'
 
 const Partnership = () => {
   const partnershipTypes = [
@@ -77,7 +76,7 @@ const Partnership = () => {
               transition={{ delay: 0.2, type: "spring", stiffness: 200 }}
               className="inline-flex items-center justify-center w-16 h-16 bg-blue-100 rounded-full mb-6"
             >
-              <Handshake className="w-8 h-8 text-blue-600" />
+              <Building2 className="w-8 h-8 text-blue-600" />
             </motion.div>
             <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
               Partner With Us

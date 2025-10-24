@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import { motion } from 'framer-motion'
 import { HelpCircle, Search, MessageCircle, Phone, Mail, ChevronDown, ChevronUp } from 'lucide-react'
 

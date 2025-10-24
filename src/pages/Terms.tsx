@@ -1,4 +1,3 @@
-import React from 'react'
 import { motion } from 'framer-motion'
 import { FileText, CheckCircle, AlertCircle, Scale, Users } from 'lucide-react'
 
